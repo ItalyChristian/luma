@@ -7,6 +7,10 @@ Landing page design project developed as part of a technical challenge.
 - Node.js 20.9 or later
 - Yarn 1.22.22 is recommended. The project includes `yarn.lock` and declares this Yarn version in `package.json`.
 
+## Status
+
+🚧 under construction
+
 ## Deployed version
 
 Available here: https://luma-alpha-blond.vercel.app/
